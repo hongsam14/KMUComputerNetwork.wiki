@@ -15,6 +15,8 @@ Stop-and-wait 방식으로 패킷을 하나씩 보내는 것이 시간이 오래
 (따라서 ack loss가 발생해도 패킷이 정상적으로 받은 것을 알 수 있다.)
 3. receiver는 버퍼가 없다. 올바른 패킷이 오면 처리하는 구조이기 때문.
 
+![스크린샷 2022-12-31 오후 9 37 19](https://user-images.githubusercontent.com/69339846/210136994-2f70c69f-1f1e-4da2-a5b4-2e6fcbf0b7e9.png)
+
 ![스크린샷 2022-12-31 오후 9 22 15](https://user-images.githubusercontent.com/69339846/210136602-edf5f55b-fe50-46dd-8a43-7bc3250e3490.png)
 
 ### Selective-Repeat
@@ -27,6 +29,4 @@ receiver에서 개별적인 패킷의 오류를 확인하고 ack를 보내줌.
 
 ![스크린샷 2022-12-31 오후 9 33 44](https://user-images.githubusercontent.com/69339846/210136920-c62794b6-8fa0-4ca6-b971-4f5d86238bdf.png)
 
-
-
-
+4. dilemma: window size < sequence number / 2 여야 한다.
