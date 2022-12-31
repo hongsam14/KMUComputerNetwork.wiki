@@ -30,3 +30,14 @@ receiver에서 개별적인 패킷의 오류를 확인하고 ack를 보내줌.
 ![스크린샷 2022-12-31 오후 9 33 44](https://user-images.githubusercontent.com/69339846/210136920-c62794b6-8fa0-4ca6-b971-4f5d86238bdf.png)
 
 4. dilemma: window size < sequence number / 2 여야 한다.
+
+# TCP Protocol
+
+1. Full duplex data transfer: 데이터 통신을 할 때 양방향으로 데이터가 흐른다.
+2. point-to-point: 하나의 sender는 하나의 receiver와 통신한다.
+3. reliable, in-order byte stream: 데이터는 순서대로 넘겨지며, byte단위로 처리하기 때문에 application message를 신경쓰지 않는다.
+4. pipelined: TCP congestion과 flow control이 window size를 결정한다.
+5. connection-oriented: 통신을 하기 앞서 handshaking 과정을 통해 sender와 receiver의 상태를 확인한다.
+6. flow controlled: sender는 receiver의 상태를 체크하며 전송량을 조절한다.
+
+ 
