@@ -40,4 +40,4 @@ receiver에서 개별적인 패킷의 오류를 확인하고 ack를 보내줌.
 5. connection-oriented: 통신을 하기 앞서 handshaking 과정을 통해 sender와 receiver의 상태를 확인한다.
 6. flow controlled: sender는 receiver의 상태를 체크하며 전송량을 조절한다.
 
- 
+![스크린샷 2023-01-01 오후 4 24 50](https://user-images.githubusercontent.com/69339846/210163710-d0377f32-eb80-4163-9543-69ad3dd48a10.png)
